@@ -398,6 +398,7 @@
 <polygon points="904.2,313.7 919.4,313.7 911.8,320.3 896.6,320.3" fill="#161b22"/>
 <polygon points="896.2,320.7 911.4,320.7 903.8,327.3 888.6,327.3" fill="#161b22"/>
 <polygon points="888.2,327.7 903.4,327.7 895.8,334.3 880.6,334.3" fill="#161b22"/>
+<polygon points="880.2,334.7 895.4,334.7 887.8,341.3 872.6,341.3" fill="#161b22"/>
 <text x="48" y="368.5" fill="#6e7681" font-size="11">Dec</text>
 <text x="80" y="368.5" fill="#6e7681" font-size="11">Jan</text>
 <text x="144" y="368.5" fill="#6e7681" font-size="11">Feb</text>
@@ -455,7 +456,7 @@
 <g class="b" style="transform-origin:772px 338px;animation-delay:1.4s"><polygon points="763.1,340.6 775,340.6 775,313.1 763.1,313.1" fill="#56d364"/><polygon points="775,340.6 780.9,335.4 780.9,307.9 775,313.1" fill="#347f3c"/><polygon points="769,307.9 780.9,307.9 775,313.1 763.1,313.1" fill="#78dc83"/><path d="M770.2,331.1L773.1,331.1L773.1,328.5L770.2,328.5ZM770.2,325.6L773.1,325.6L773.1,323L770.2,323Z" fill="#388941" opacity=".5"/><path d="M765,336.6L767.9,336.6L767.9,334L765,334ZM770.2,336.6L773.1,336.6L773.1,334L770.2,334ZM765,331.1L767.9,331.1L767.9,328.5L765,328.5ZM765,325.6L767.9,325.6L767.9,323L765,323Z" fill="#eafff0" opacity="0.7"/><path d="M776.3,335.5L779.6,332.5L779.6,329.9L776.3,332.9ZM776.3,330L779.6,327L779.6,324.4L776.3,327.4Z" fill="#225327" opacity=".5"/><path d="M776.3,324.5L779.6,321.5L779.6,318.9L776.3,321.9Z" fill="#eafff0" opacity="0.5"/></g>
 <g class="b" style="transform-origin:836px 338px;animation-delay:1.6s"><polygon points="827.1,340.6 839,340.6 839,319.9 827.1,319.9" fill="#3fb950"/><polygon points="839,340.6 844.9,335.4 844.9,314.7 839,319.9" fill="#266f30"/><polygon points="833,314.7 844.9,314.7 839,319.9 827.1,319.9" fill="#65c773"/><path d="M834.2,336.6L837.1,336.6L837.1,334L834.2,334Z" fill="#297834" opacity=".5"/><path d="M829,336.6L831.9,336.6L831.9,334L829,334ZM829,331.1L831.9,331.1L831.9,328.5L829,328.5ZM834.2,331.1L837.1,331.1L837.1,328.5L834.2,328.5Z" fill="#eafff0" opacity="0.7"/><path d="M840.3,335.5L843.6,332.5L843.6,329.9L840.3,332.9ZM840.3,330L843.6,327L843.6,324.4L840.3,327.4Z" fill="#eafff0" opacity="0.5"/></g>
 <g class="b" style="transform-origin:852px 338px;animation-delay:1.6s"><polygon points="843.1,340.6 855,340.6 855,319.9 843.1,319.9" fill="#3fb950"/><polygon points="855,340.6 860.9,335.4 860.9,314.7 855,319.9" fill="#266f30"/><polygon points="849,314.7 860.9,314.7 855,319.9 843.1,319.9" fill="#65c773"/><path d="M845,336.6L847.9,336.6L847.9,334L845,334Z" fill="#297834" opacity=".5"/><path d="M850.2,336.6L853.1,336.6L853.1,334L850.2,334ZM845,331.1L847.9,331.1L847.9,328.5L845,328.5ZM850.2,331.1L853.1,331.1L853.1,328.5L850.2,328.5Z" fill="#eafff0" opacity="0.7"/><path d="M856.3,335.5L859.6,332.5L859.6,329.9L856.3,332.9ZM856.3,330L859.6,327L859.6,324.4L856.3,327.4Z" fill="#19481f" opacity=".5"/></g>
-<text x="40" y="393" fill="#6e7681" font-size="11">@MihiranNimansha  |  Dec 21, 2025 to Dec 25, 2026  |  public contributions</text>
+<text x="40" y="393" fill="#6e7681" font-size="11">@MihiranNimansha  |  Dec 21, 2025 to Dec 26, 2026  |  public contributions</text>
 <text x="940" y="393" text-anchor="end" fill="#6e7681" font-size="11">More</text>
 <rect x="822" y="383" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="838" y="383" width="11" height="11" rx="2" fill="#1b6e3a"/>
